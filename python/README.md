@@ -1,5 +1,7 @@
 # adbc-driver-spark (Python)
 
+> **Moved:** This driver is now part of [adbc-drivers/spark](https://github.com/adbc-drivers/spark), and development continues there. See the [migration guide](https://hyukjinkwon.github.io/adbc-driver-spark/migration/) to switch.
+
 [Apache Arrow ADBC](https://arrow.apache.org/adbc/) driver for
 [Apache Spark Connect](https://spark.apache.org/docs/latest/spark-connect-overview.html).
 
