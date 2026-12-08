@@ -1,6 +1,11 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # ADBC Driver for Spark Connect
 
+!!! note "Moved to adbc-drivers/spark"
+    This driver is now part of [adbc-drivers/spark](https://github.com/adbc-drivers/spark),
+    and development continues there. See
+    [Migrating to adbc-drivers/spark](migration.md) to switch.
+
 An [Apache Arrow ADBC](https://arrow.apache.org/adbc/) driver for **Apache Spark Connect**.
 It speaks the Spark Connect gRPC protocol and exposes it through the standard ADBC
 API, so you get Arrow-native result sets from Spark with zero copy into pandas,

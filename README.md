@@ -1,5 +1,7 @@
 # ADBC Driver for Spark Connect
 
+> **Moved:** This driver is now part of [adbc-drivers/spark](https://github.com/adbc-drivers/spark), and development continues there. See the [migration guide](docs/migration.md) to switch.
+
 [![CI](https://github.com/HyukjinKwon/adbc-driver-spark/actions/workflows/ci.yml/badge.svg)](https://github.com/HyukjinKwon/adbc-driver-spark/actions/workflows/ci.yml)
 [![Docs](https://github.com/HyukjinKwon/adbc-driver-spark/actions/workflows/docs.yml/badge.svg)](https://hyukjinkwon.github.io/adbc-driver-spark/)
 [![PyPI](https://img.shields.io/pypi/v/adbc-driver-spark.svg)](https://pypi.org/project/adbc-driver-spark/)

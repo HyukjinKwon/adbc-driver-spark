@@ -82,6 +82,7 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Get started:
+      - Migrating to adbc-drivers/spark: migration.md
       - Installation: installation.md
       - Quickstart: quickstart.md
       - Connecting and Authentication: connecting.md
